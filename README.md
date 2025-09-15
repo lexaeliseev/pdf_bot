@@ -16,7 +16,7 @@ Telegram бот для обрезки PDF файлов по страницам.
     pip install -r requirements.txt 
     ```
 
-4. Установите зависимости:
+4. Укажите токен:
     ```
     BOT_TOKEN=your_bot_token_here    
     ```
